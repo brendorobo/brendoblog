@@ -2,9 +2,9 @@
 // Update `updated` whenever you change something here.
 
 export const NOW = {
-  updated: '2026-10-14',
+  updated: '2026-12-11',
   items: [
-    { k: 'studying', v: 'Working toward the GCFA (SANS FOR508)' },
+    { k: 'just passed', v: 'GCFA: GIAC Certified Forensic Analyst (SANS FOR508)' },
     // { k: 'reading', v: '...' },
     // { k: 'writing', v: '...' },
   ],

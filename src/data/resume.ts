@@ -2,7 +2,7 @@
 // Email and home town are intentionally left off the public site.
 
 export const SUMMARY =
-  'Cybersecurity analyst with over two years of hands-on experience in incident response, digital forensics and security operations at a regional electric utility. I investigate incidents across endpoint, identity, email and cloud environments, and write incident documentation that maps attacker activity to MITRE ATT&CK for technical teams and stakeholders. Experienced with SIEM, EDR, SOAR, threat intelligence and threat hunting. Working toward the GIAC Certified Forensic Analyst (GCFA) with a goal of specializing in digital forensics.';
+  'Cybersecurity analyst with over two years of hands-on experience in incident response, digital forensics and security operations at a regional electric utility. I investigate incidents across endpoint, identity, email and cloud environments, and write incident documentation that maps attacker activity to MITRE ATT&CK for technical teams and stakeholders. Experienced with SIEM, EDR, SOAR, threat intelligence and threat hunting. GIAC Certified Forensic Analyst (GCFA), with a goal of specializing in digital forensics.';
 
 export const EXPERIENCE = [
   {
