@@ -29,7 +29,7 @@ const moodText = NOW.mood.text || lastLog?.note;
       <div class="eyebrow">// digital forensics · incident response · write-ups</div>
       <h1>Learning DFIR in public, <span class="hl">one artifact at a time.</span></h1>
       <p class="lede">
-        I’m Brendon, a cybersecurity analyst working in SOC operations and incident response. I’m going deeper into forensics and working toward the{' '}
+        I’m Brendon, a cybersecurity analyst working in SOC operations and incident response. I’m going deeper into forensics and recently earned the{' '}
         <strong>{CURRENT_CERT.name}</strong>. Here I write up what I study, the cases and CTFs I work through, and what I learn from them.
       </p>
       <div class="cta">
@@ -54,7 +54,7 @@ const moodText = NOW.mood.text || lastLog?.note;
           <dt class="mono">sans class</dt>
           <dd>FOR508 live, Oct 17–22 <span class="mono badge" data-class-status></span></dd>
         </div>
-        <div><dt class="mono">exam goal</dt><dd>{CURRENT_CERT.name} in {CURRENT_CERT.target}</dd></div>
+        <div><dt class="mono">certified</dt><dd>{CURRENT_CERT.name} · passed {CURRENT_CERT.passed} <span class="mono badge">✓</span></dd></div>
         {mood && (
           <div><dt class="mono">feeling</dt><dd><span class="mood">{mood.emoji} {mood.label}</span>{moodText && <span class="muted"> · {moodText}</span>}</dd></div>
         )}
